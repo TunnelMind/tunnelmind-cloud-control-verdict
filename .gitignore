@@ -1,0 +1,4 @@
+node_modules/
+verdict*.json
+*.log
+.DS_Store
