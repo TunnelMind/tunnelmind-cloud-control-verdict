@@ -13,7 +13,7 @@
 
 import { reconcile } from './reconcile.js';
 import { verifyInclusion, leafHash } from './log.js';
-import { canonicalize, canonicalizeBytes } from './receipt-v1.js';
+import { canonicalize, canonicalizeBytes } from './jcs.js';
 
 const subtle = globalThis.crypto.subtle;
 
