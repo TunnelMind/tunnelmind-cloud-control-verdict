@@ -1,3 +1,6 @@
+> **ARCHIVED 2026-08-02** — research-house shift, part 2 (repo lockdown).
+> Cisco Cloud Control MCP adapter from the pre-research-house story. The live verdict surface is data.tunnelmind.ai. No successor.
+
 # TunnelMind Verdict Lookup for Cisco Cloud Control agents (MCP)
 
 A cross-organization **reputation lookup** that Cisco Cloud Control / AgenticOps
